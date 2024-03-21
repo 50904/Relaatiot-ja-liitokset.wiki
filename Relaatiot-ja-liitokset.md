@@ -11,10 +11,12 @@ Taulujen välistä relaatioita on esim. seuraavat:
 * Yksi-moneen -> tavoite
 * Monta-moneen -> puretaan välittävän käsitteen (taulun) avulla kahdeksi yksi-moneen-relaatioksi
 
-https://i.imgur.com/4sSQD50.png
+![javaw_kiNX7K08ml](https://github.com/50904/Relaatiot-ja-liitokset/assets/156064167/e6fbba7e-883a-4a77-b2d7-c886dd7f7f4d)
+
 
 Ylläolevassa kuvassa on yksi-moneen-relaatio `Töntekijä` -taulun ja `Liittymä` -taulun välillä. Pallo tarkoittaa nollaa, pystyviiva yhtä ja haarukka montaa. Relaation tyyppi luetaan "yhdellä työntekijälle nolla, yksi tai monta liittymää". Kuvassa on standardoitu esitystapa. Useimmat tietokannan hallintajärjestelmät esittävät tämän eri tavalla, esim. SQL Server näyttää relaation muodossa:
 
-https://i.imgur.com/hcOIvsu.png
+![vmware_koFjU9bp8t](https://github.com/50904/Relaatiot-ja-liitokset/assets/156064167/0f697c88-df75-4091-8c9d-c49e5f41fc80)
 
-Avain kuvaa yhtä ja äärettömän 
+
+Avain kuvaa yhtä ja äärettömän merkillä monta.
