@@ -35,10 +35,22 @@ Monta-moneen relaatio ovat mahdollisia ja jopa sallittuja monissa SQL-toteutukse
 
 ![javaw_uk78E69eVE](https://github.com/50904/Relaatiot-ja-liitokset/assets/156064167/10c87a77-e413-4688-968e-d9c4dc456ec9)
 
-Kuvassa on määritelty monta-moneen liitos. Todellisuudessa samaa puhelinumeroa ei voi kirjoittaa `Liittymä`-tauluun toistamiseen, koska se on oltava taulun perusavaintietona ainutkertainen. Yhtenä ratkaisuna voisi tehdä siten, että perusavain muodostuisi puhelinnumerosta ja työntekijäID:sta. Yleisin ratkaisu on kuitenkin tehdä uusi taulu `Puhelimen käyttäjä`, joka käyttää viiteavaimina sekä puhelinnumeroa että `TyöntekijäID`:stä.
+Kuvassa on määritelty monta-moneen liitos. Todellisuudessa samaa puhelinumeroa ei voi kirjoittaa `Liittymä`-tauluun toistamiseen, koska se on oltava taulun perusavaintietona ainutkertainen. Yhtenä ratkaisuna voisi tehdä siten, että perusavain muodostuisi puhelinnumerosta ja työntekijäID:sta. Yleisin ratkaisu on kuitenkin tehdä uusi taulu `Liittymän käyttäjä`, joka käyttää viiteavaimina sekä puhelinnumeroa että `TyöntekijäID`:stä.
 
 ![javaw_bqSSpWJyrs](https://github.com/50904/Relaatiot-ja-liitokset/assets/156064167/359c273c-f7d9-4b50-8b69-33ae9545d30d)
 
+Taulussa tiedot ovat viiteavaimina, jolloin alkuperäisten taulujen perusavianrakennetta ei tarvinnut muuttaa. Jos tauluissa on jo syötettyjä tietoja, perusavainmuutoskset eivät yleensä enää onnistu.
+
+## Viite-eheys
+Relaatioiden avulla on tarkoitus ylläpitää tietojen oikeellisuutta eli viite-eheyttä (referential integrity) tietokannassa. Perusavain-viiteavain-pari estää sellaisen tiedon käyttämisen viiteavaimena, jota ei löydy perusavaimen taulusta. Tämä on tärkeää tietoja syöttäessä (INSERT). Päivitystä (UPDATE) ja poistoja varten voidaan tehdä lisäasetuksia, joiden avulla perusavaimen muutos tai poisto päivittyy automaattisesti viiteavaimeen.
+
+![javaw_yiSEA8MLRv](https://github.com/50904/Relaatiot-ja-liitokset/assets/156064167/298d0f0f-445e-447a-bd1f-da8d9dacb2ea)
+
+*`CASCADE` (vyörytys): perusavaimen muutokset vaikuttavat viiteavaimeen
+*`No Action`: viiteavain jää ennalleen 
+*`Restrict`: Jos tietoa on käytetty viiteavaimeen, sitä ei voi muuttaa tai poistaa
+*`Set Null`: Poistetaan viiteavaimen arvo asettamalla se tyhjäksi 
+*`Set Default`: Asetetaan viiteavaimen arvoksi sille määritelty oletusarvo
 
 
 
