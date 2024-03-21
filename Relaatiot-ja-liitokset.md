@@ -25,3 +25,14 @@ Avain kuvaa yhtä ja äärettömän merkillä monta.
 Seuraavassa esmerkissä yhdellä työntekijälle on yksi työnimike. Relaatio on sallittu, mutta turha, sillä taulut voidaan yhdistää.
 
 ![javaw_Pc8AiIkXhl](https://github.com/50904/Relaatiot-ja-liitokset/assets/156064167/cb62c47e-84b1-44d1-a5d0-84092dadaa51)
+
+Yhistämisen jälkeen tilanne on tämä:
+
+![javaw_fRxpXwevcB](https://github.com/50904/Relaatiot-ja-liitokset/assets/156064167/14debb92-66a2-4370-9abd-0740c838108d)
+
+## MONTA-MONEEN-RELAATIO
+Monta-moneen relaatio ovat mahdollisia ja jopa sallittuja monissa SQL-toteutuksessa. Hyvä tapa on kuitenkin hankittua niistä eroon purkamalla relaatio kahdeksi yksi-moneen relaatioksi. Esimerkissä tyäntekijällä voi olla monta puhelinta, mutta yhtä puhelinta ei voi käyttää useampi henkilö:
+
+![javaw_uk78E69eVE](https://github.com/50904/Relaatiot-ja-liitokset/assets/156064167/10c87a77-e413-4688-968e-d9c4dc456ec9)
+
+Kuvassa on määritelty monta-moneen liitos. Todellisuudessa samaa puhelinumeroa ei voi kirjoittaa `Liittymä`-tauluun toistamiseen, koska se on oltava taulun perusavaintietona ainutkertainen. Yhtenä ratkaisuna voisi tehdä siten, että perusavain muodostuisi puhelinnumerosta ja työntekijäID:sta. Yleisin ratkaisu on kuitenkin tehdä uusi taulu `Puhelimen käyttäjä`, joka käyttää viiteavaimina sekä puhelinnumeroa että `TyöntekijäID`:stä.
