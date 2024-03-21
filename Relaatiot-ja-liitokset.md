@@ -20,3 +20,8 @@ Ylläolevassa kuvassa on yksi-moneen-relaatio `Töntekijä` -taulun ja `Liittym�
 
 
 Avain kuvaa yhtä ja äärettömän merkillä monta.
+
+## Yksi-yhteen relaatio
+Seuraavassa esmerkissä yhdellä työntekijälle on yksi työnimike. Relaatio on sallittu, mutta turha, sillä taulut voidaan yhdistää.
+
+![javaw_Pc8AiIkXhl](https://github.com/50904/Relaatiot-ja-liitokset/assets/156064167/cb62c47e-84b1-44d1-a5d0-84092dadaa51)
