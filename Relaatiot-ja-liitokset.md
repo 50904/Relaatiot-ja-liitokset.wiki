@@ -52,6 +52,19 @@ Relaatioiden avulla on tarkoitus ylläpitää tietojen oikeellisuutta eli viite-
 *`Set Null`: Poistetaan viiteavaimen arvo asettamalla se tyhjäksi 
 *`Set Default`: Asetetaan viiteavaimen arvoksi sille määritelty oletusarvo
 
+Taulun tietojen pakollisuus vaikuttaa olellisesti siihen, mitä vaihtoehtoja voi valita.
+
+# Liitosehdot
+Relaatiot vaikuttavat tietojen syöttöön, päivittämiseen ja poistamiseen. Vastaavasti tietojen hakeminen (SELECT) halutaan vaikuttaa määrittelemällä liitosehtoja (JOIN). SQL Server luo liitosehtoja automaattisesti relaatioiden perusteella helpottaen ohjelmoijan työtä. Muissa tietokannan hallintajärjestelmissä näin ei tehdä. vaan ohjelmoija joutuu määrittelemään liitosehdot käsin.
+
+* Sisäliitos (INNER JOIN) -> tulee oletuksena perus-viiteavain-parista
+* Ristiliitos (CROSS JOIN) -> ehdot puuttuvat kokonaan, kaikki mahdoliset kobinaatiot
+* Vasen ulkoliitos (LEFT OUTLER JOIN)
+* Oikea ulkoliitos (RIGHT OUTER JOIN)
+* Täydellinen ulkoliitos (FULL OUTER JOIN)
+* Luonnollinen liitos (NATURAL JOIN)
+
+Liitokset voidaan korvata oikean tulosjoukon (Result set) saamiseksi korvata myös sopivilla WHERE-ehdoilla, mutta liitoksia käyttämällä saadaan parempi suorituskyky.
 
 
 
